@@ -1,0 +1,34 @@
+@base_url = http://localhost:8000/api
+
+####
+GET {{base_url}}/registrations
+
+####
+
+GET {{base_url}}/registrations/21
+
+####
+
+POST {{base_url}}/registrations
+Content-Type: application/json
+Accept: application/json
+
+{
+    "training_id": 5,
+    "member_name": "Winch Eszter",
+    "email": "winch.eszter@hotmail.com",
+    "persons": 3
+}
+
+####
+
+PATCH {{base_url}}/registrations/276
+Content-Type: application/json
+Accept: application/json
+
+{
+    "member_name": "Winch Eszterke"
+}
+
+####
+DELETE {{base_url}}/registrations/276

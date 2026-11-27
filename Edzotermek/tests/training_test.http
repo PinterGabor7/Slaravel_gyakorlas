@@ -1,0 +1,40 @@
+@base_url = http://localhost:8000/api
+
+####
+
+GET {{base_url}}/trainings
+
+####
+
+GET {{base_url}}/trainings/5
+
+####
+
+POST {{base_url}}/trainings
+Content-Type: application/json
+Accept: application/json
+
+{
+    "name": "Gipsz Jakab",
+    "trainer": "Giga Bá",
+    "starts_at": "2026-12-24 13:00:00",
+    "duration": 90,
+    "price": 1500,
+    "free_spots": 0
+}
+
+####
+
+PATCH {{base_url}}/trainings/21
+Content-Type: application/json
+Accept: application/json
+
+{
+    "name": "Gipsz Jakabocska"
+}
+
+####
+DELETE {{base_url}}/trainings/21
+
+####
+GET {{base_url}}/trainings/1/registrations
